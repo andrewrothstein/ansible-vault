@@ -7,3 +7,4 @@
       - name: '{{ vault_app.name | default("vault") }}'
         ver: '{{ vault_app.ver | default(vault_ver) }}'
         meta: '{{ vault_app.meta | default("") }}'
+        checksums: '{{ vault_app.checksums | default(vault_checksums) }}'

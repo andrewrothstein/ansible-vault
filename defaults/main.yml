@@ -1,3 +1,41 @@
 ---
 # defaults file for vault
-vault_ver: 2.2.2
+vault_ver: 2.2.3
+# signed by HashiCorp; printed by dl-checksum.sh in the andrewrothstein.hashi role
+vault_checksums:
+  # https://releases.hashicorp.com/vault/2.2.2/vault_2.2.2_SHA256SUMS
+  '2.2.2':
+    darwin_amd64: sha256:57ce53e10b266d2c1c2c3646813e434777e9bddb4e5377e7e1250e85ca98a2f9
+    darwin_arm64: sha256:75843ff0559dfa4d69bfde073f98caaa22674c27fd80446d092ad2069d7f25f8
+    linux_amd64: sha256:5700edf139113609962fe371af7d2a53de8ecb720d545dc39b43de204515d3c4
+    linux_arm64: sha256:78634c8672601ad1ca9b27f24e76c54224d12521c59ece957ab8d23976ddca12
+    windows_amd64: sha256:23dc7f8928d755c5b885a82bcc69323616bb856a28973c0dad7aaa24ce0a7d6d
+  # https://releases.hashicorp.com/vault/2.2.2+ent/vault_2.2.2+ent_SHA256SUMS
+  '2.2.2+ent':
+    darwin_amd64: sha256:bdb333de9768b9002b1726f0747799e4e6c7100349974fd279f467ba7ee7d94b
+    darwin_arm64: sha256:5aec68de3739616da9109493006292526fd701c8aa4617c7d710c068b333bb90
+    linux_amd64: sha256:23199c7d6d15789507d91890116d2e5c2d7495dd82fe4d9572954b2b50cedfbd
+    linux_arm64: sha256:bc1291499867d1385c0145ea8ec560b8f1eb6e02698162bf214ca22de7ed0237
+    windows_amd64: sha256:663047b7e759c0db505d3a586868d44cf7a551586b6d695c14dbbe3f81cc4b2e
+  # https://releases.hashicorp.com/vault/2.2.2+ent.hsm/vault_2.2.2+ent.hsm_SHA256SUMS
+  '2.2.2+ent.hsm':
+    linux_amd64: sha256:0f9292f765b0bd4c6c69133c7f89adb528fa534c6ab1b8d8bf5d9915cadb46d2
+    linux_arm64: sha256:a6a17b9107e0ddafa32fd4b241e1fc03e3a0e57633e024322e6b1e6f5e025535
+  # https://releases.hashicorp.com/vault/2.2.3/vault_2.2.3_SHA256SUMS
+  '2.2.3':
+    darwin_amd64: sha256:6325de220c11acb339bf45d314e03b40cd4aaf3dd9a7cbe1892e6fc439ec85da
+    darwin_arm64: sha256:445baece1ce189f415bddfd266b69698163ed8aa7168a530d6d20bf4ebf8fffe
+    linux_amd64: sha256:20510e55f84c231b78d216539fa0fc8e0116ce1e67ddd6b0f6d57eb730fc3216
+    linux_arm64: sha256:1bb6a68dfd5fb237048c5214efd47456b91ab77783cadcf6e7f71495b5ed5eef
+    windows_amd64: sha256:07d9e2ef7e77460f1ccdd09acb7fe6bf6e9d6cac7af9a0a668113643451e60fd
+  # https://releases.hashicorp.com/vault/2.2.3+ent/vault_2.2.3+ent_SHA256SUMS
+  '2.2.3+ent':
+    darwin_amd64: sha256:9bcd8a6a1cff16d09a0acca725010660a844e8c4ef3474f2a0477be2b33c75f9
+    darwin_arm64: sha256:31254a9b1b5cb3834728c679f0ad654925408afc00343006d7e2ad5f8e3bdd00
+    linux_amd64: sha256:e8402b523975b0671d4d183a65a9e6cd46a108cfe05cbf43a24a0c7b39abf33d
+    linux_arm64: sha256:d158a421836e2ad87fa432928f378e0848777d6d9b3f15da10431501263dc637
+    windows_amd64: sha256:b26ef492c3815a0beb48d4d0135539fbf4b13b8701504d6b46b7bb048bbd5965
+  # https://releases.hashicorp.com/vault/2.2.3+ent.hsm/vault_2.2.3+ent.hsm_SHA256SUMS
+  '2.2.3+ent.hsm':
+    linux_amd64: sha256:e5058da88e633e5b30836812a4cc277630df2cb4787e1aa28a4742e1e027cf7f
+    linux_arm64: sha256:f48cc7027f1e92b118fa8ffcd74a8e9fffd2aa10bb4f4962ca097a4b931c5990
