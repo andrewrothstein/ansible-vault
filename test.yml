@@ -1,6 +1,8 @@
 ---
 - name: Test andrewrothstein.vault for ent
   hosts: all
+  vars:
+    hashi_require_pinned_checksums: true
   roles:
     - role: '{{ playbook_dir }}'
       vault_app:
@@ -8,6 +10,8 @@
         meta: ent
 - name: Test andrewrothstein.vault for ent.hsm
   hosts: all
+  vars:
+    hashi_require_pinned_checksums: true
   roles:
     - role: '{{ playbook_dir }}'
       vault_app:
@@ -15,6 +19,8 @@
         meta: ent.hsm
 - name: Test andrewrothstein.vault standard
   hosts: all
+  vars:
+    hashi_require_pinned_checksums: true
   tasks:
     - name: Installing andrewrothstein.vault
       ansible.builtin.include_role:
